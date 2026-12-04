@@ -1,8 +1,10 @@
 # Project S · P04 · Optimal mean comparisons in ordinary Shellsort
 
-Miaozhen Yu (俞缪臻) · [Project S directory](https://github.com/EternalYMZ/Optimal-mean-costs-of-three-pass-Shellsort/blob/main/PROJECT-S.md)
+Miaozhen Yu (俞缪臻) · [Project S directory](https://github.com/EternalYMZ/Project-S)
 
 For n ≥ 2 distinct keys in uniform random order, a table fixed from n alone attains the minimum mean key comparison count over ordinary strictly decreasing gap tables ending in 1. This minimum is between log₂(n!) and (1 + 2^165)n log₂ n. The same family works for arbitrary ordered key sets. A separate upper-bound witness has at most floor(log₂ n) passes. The cost of generating a table is outside this comparison count.
+
+The random-table guarantee takes an expectation over a table drawn before reading the input. Deterministic selection for a prescribed input law averages under that law. The sharper distributional and selection constants below have analytical derivations. The all-size formal mean upper bound remains the one stated above.
 
 ## Check the Lean statements
 
