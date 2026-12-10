@@ -1,0 +1,141 @@
+{
+  "record": "P04",
+  "excerpts": [
+    {
+      "file": "2026-11-19-predetermined-fast-words.md",
+      "date": "2026-11-19",
+      "anchor": "P04:fe3fbebaa",
+      "sha256": "5cce5597dadca9c4720e660f4fe8b1fcdd3e2dcc805adafe2e4148b18a1109cf",
+      "first_line": 1,
+      "last_line": 28
+    },
+    {
+      "file": "2026-11-20-spectral-projection-audit.md",
+      "date": "2026-11-20",
+      "anchor": "P04:fe3fbebaa",
+      "sha256": "6db314743df029563d453d97c3e481e370f66a0f71fa410e38770300169f524f",
+      "first_line": 1,
+      "last_line": 17
+    },
+    {
+      "file": "2026-11-20-actual-block-optimum.md",
+      "date": "2026-11-20",
+      "anchor": "P04:fe3fbebaa",
+      "sha256": "ec472124e06f461ec48300a024f062d9cfe4666e6e88c1113ed6ea2b78c090cf",
+      "first_line": 1,
+      "last_line": 24
+    },
+    {
+      "file": "2026-11-20-actual-block-mechanism.md",
+      "date": "2026-11-20",
+      "anchor": "P04:fe3fbebaa",
+      "sha256": "879ee4e2c42e9b3f3bcbfdcf5898fd95466135228e42f88cbe1bbb5f077cb480",
+      "first_line": 31,
+      "last_line": 72
+    },
+    {
+      "file": "2026-11-20-finite-certificate-replays.md",
+      "date": "2026-11-20",
+      "anchor": "P04:fe3fbebaa",
+      "sha256": "24306c7c2be24621a368e741bc49492973ad9744d1d988fb619d52acc8fbfd21",
+      "first_line": 1,
+      "last_line": 10
+    },
+    {
+      "file": "2026-11-22-billion-key-entropy.md",
+      "date": "2026-11-22",
+      "anchor": "P04:7041c6724",
+      "sha256": "7f037ade564baa1867101ab56c1c9dbcba66aa1201b163c36d1648c955f8b0bb",
+      "first_line": 1,
+      "last_line": 102
+    },
+    {
+      "file": "2026-11-26-periodic-catalogues.md",
+      "date": "2026-11-26",
+      "anchor": "P04:7d131c7d3",
+      "sha256": "b9a343edfd742bf41cb88e11a0a7225166b0a70bdee0c76706009c2f3d256803",
+      "first_line": 1,
+      "last_line": 34
+    }
+  ],
+  "public_evidence": {
+    "P04:7041c6724": {
+      "kind": "Git commit",
+      "commit": "7041c672477840b81d4b407fde22f86d694d53fe",
+      "url": "https://github.com/EternalYMZ/Optimal-mean-comparisons-in-Shellsort/commit/7041c672477840b81d4b407fde22f86d694d53fe",
+      "git_commit_utc": "2026-11-21T23:59:02Z",
+      "push": {
+        "event_id": "27999587279",
+        "server_utc": "2026-11-21T23:59:06Z",
+        "head": "7041c672477840b81d4b407fde22f86d694d53fe",
+        "event_feed": "https://api.github.com/repos/EternalYMZ/Optimal-mean-comparisons-in-Shellsort/events?per_page=100"
+      },
+      "signature_verified_utc": null
+    },
+    "P04:7d131c7d3": {
+      "kind": "Git commit",
+      "commit": "7d131c7d3f1f51ff13045df423591004fc5737e7",
+      "url": "https://github.com/EternalYMZ/Optimal-mean-comparisons-in-Shellsort/commit/7d131c7d3f1f51ff13045df423591004fc5737e7",
+      "git_commit_utc": "2026-11-26T07:42:03Z",
+      "push": {
+        "event_id": "28421605459",
+        "server_utc": "2026-11-26T07:42:07Z",
+        "head": "7d131c7d3f1f51ff13045df423591004fc5737e7",
+        "event_feed": "https://api.github.com/repos/EternalYMZ/Optimal-mean-comparisons-in-Shellsort/events?per_page=100"
+      },
+      "signature_verified_utc": null
+    },
+    "P04:9549ed121": {
+      "kind": "Git commit",
+      "commit": "9549ed1213aec337c079431f5e03b2cff54b52e0",
+      "url": "https://github.com/EternalYMZ/Optimal-mean-comparisons-in-Shellsort/commit/9549ed1213aec337c079431f5e03b2cff54b52e0",
+      "git_commit_utc": "2026-11-25T13:49:07Z",
+      "push": {
+        "event_id": "28342486416",
+        "server_utc": "2026-11-25T13:49:12Z",
+        "head": "9549ed1213aec337c079431f5e03b2cff54b52e0",
+        "event_feed": "https://api.github.com/repos/EternalYMZ/Optimal-mean-comparisons-in-Shellsort/events?per_page=100"
+      },
+      "signature_verified_utc": null
+    },
+    "P04:a1f60eb49": {
+      "kind": "Git commit",
+      "commit": "a1f60eb498a0330ed1d71d4a4ba351caa762e8dc",
+      "url": "https://github.com/EternalYMZ/Optimal-mean-comparisons-in-Shellsort/commit/a1f60eb498a0330ed1d71d4a4ba351caa762e8dc",
+      "git_commit_utc": "2026-11-26T07:39:26Z",
+      "push": {
+        "event_id": "28313904771",
+        "server_utc": "2026-11-26T07:39:44Z",
+        "head": "a1f60eb498a0330ed1d71d4a4ba351caa762e8dc",
+        "event_feed": "https://api.github.com/repos/EternalYMZ/Optimal-mean-comparisons-in-Shellsort/events?per_page=100"
+      },
+      "signature_verified_utc": null
+    },
+    "P04:cdebfde06": {
+      "kind": "Git commit",
+      "commit": "cdebfde060e7b1753f97db558eea701edf94b994",
+      "url": "https://github.com/EternalYMZ/Optimal-mean-comparisons-in-Shellsort/commit/cdebfde060e7b1753f97db558eea701edf94b994",
+      "git_commit_utc": "2026-12-04T23:10:39Z",
+      "push": {
+        "event_id": "29264104038",
+        "server_utc": "2026-12-04T23:10:43Z",
+        "head": "cdebfde060e7b1753f97db558eea701edf94b994",
+        "event_feed": "https://api.github.com/repos/EternalYMZ/Optimal-mean-comparisons-in-Shellsort/events?per_page=100"
+      },
+      "signature_verified_utc": null
+    },
+    "P04:fe3fbebaa": {
+      "kind": "Git commit",
+      "commit": "fe3fbebaa0bada514b2fe3e6c2cd61cd99a858f4",
+      "url": "https://github.com/EternalYMZ/Optimal-mean-comparisons-in-Shellsort/commit/fe3fbebaa0bada514b2fe3e6c2cd61cd99a858f4",
+      "git_commit_utc": "2026-11-21T11:08:48Z",
+      "push": {
+        "event_id": "28030379065",
+        "server_utc": "2026-11-21T11:08:52Z",
+        "head": "fe3fbebaa0bada514b2fe3e6c2cd61cd99a858f4",
+        "event_feed": "https://api.github.com/repos/EternalYMZ/Optimal-mean-comparisons-in-Shellsort/events?per_page=100"
+      },
+      "signature_verified_utc": null
+    }
+  }
+}
